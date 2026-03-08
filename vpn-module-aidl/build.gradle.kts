@@ -12,7 +12,7 @@ kotlin {
 }
 
 android {
-    namespace = "com.moreflow.flowgate"
+    namespace = "com.moreflow.flowgate.aidl"
     compileSdk {
         version = release(36)
     }
